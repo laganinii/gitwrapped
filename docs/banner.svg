@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="gw-title">
+  <title id="gw-title">gitwrapped — your code has a story</title>
+
+  <defs>
+    <!-- center-left ember glow -->
+    <radialGradient id="gw-vignette" cx="210" cy="160" r="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.10"/>
+      <stop offset="0.45" stop-color="#F59E0B" stop-opacity="0.045"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- wordmark gradient: gold to ember to flame -->
+    <linearGradient id="gw-wordmark" x1="72" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="0.5" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+
+    <!-- contribution grid fades out toward the right edge -->
+    <linearGradient id="gw-grid-fade" x1="880" y1="0" x2="1178" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gw-grid-mask" maskUnits="userSpaceOnUse" x="840" y="70" width="360" height="180">
+      <rect x="840" y="70" width="360" height="180" fill="url(#gw-grid-fade)"/>
+    </mask>
+  </defs>
+
+  <!-- card -->
+  <rect width="1280" height="320" rx="16" fill="#0A0A0C"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+  <!-- ember glow -->
+  <rect width="1280" height="320" fill="url(#gw-vignette)"/>
+
+  <!-- contribution-graph motif: 12 x 6 cells, 18px with 6px gaps, dissolving right -->
+  <g mask="url(#gw-grid-mask)">
+    <g fill="#17171B">
+      <!-- row 1 -->
+      <rect x="880" y="91" width="18" height="18" rx="4"/>
+      <rect x="928" y="91" width="18" height="18" rx="4"/>
+      <rect x="952" y="91" width="18" height="18" rx="4"/>
+      <rect x="1000" y="91" width="18" height="18" rx="4"/>
+      <rect x="1024" y="91" width="18" height="18" rx="4"/>
+      <rect x="1048" y="91" width="18" height="18" rx="4"/>
+      <rect x="1072" y="91" width="18" height="18" rx="4"/>
+      <rect x="1096" y="91" width="18" height="18" rx="4"/>
+      <rect x="1120" y="91" width="18" height="18" rx="4"/>
+      <rect x="1144" y="91" width="18" height="18" rx="4"/>
+      <!-- row 2 -->
+      <rect x="904" y="115" width="18" height="18" rx="4"/>
+      <rect x="952" y="115" width="18" height="18" rx="4"/>
+      <rect x="976" y="115" width="18" height="18" rx="4"/>
+      <rect x="1000" y="115" width="18" height="18" rx="4"/>
+      <rect x="1048" y="115" width="18" height="18" rx="4"/>
+      <rect x="1072" y="115" width="18" height="18" rx="4"/>
+      <rect x="1096" y="115" width="18" height="18" rx="4"/>
+      <rect x="1120" y="115" width="18" height="18" rx="4"/>
+      <rect x="1144" y="115" width="18" height="18" rx="4"/>
+      <!-- row 3 -->
+      <rect x="880" y="139" width="18" height="18" rx="4"/>
+      <rect x="928" y="139" width="18" height="18" rx="4"/>
+      <rect x="1000" y="139" width="18" height="18" rx="4"/>
+      <rect x="1024" y="139" width="18" height="18" rx="4"/>
+      <rect x="1072" y="139" width="18" height="18" rx="4"/>
+      <rect x="1096" y="139" width="18" height="18" rx="4"/>
+      <rect x="1120" y="139" width="18" height="18" rx="4"/>
+      <rect x="1144" y="139" width="18" height="18" rx="4"/>
+      <!-- row 4 -->
+      <rect x="880" y="163" width="18" height="18" rx="4"/>
+      <rect x="904" y="163" width="18" height="18" rx="4"/>
+      <rect x="952" y="163" width="18" height="18" rx="4"/>
+      <rect x="976" y="163" width="18" height="18" rx="4"/>
+      <rect x="1024" y="163" width="18" height="18" rx="4"/>
+      <rect x="1048" y="163" width="18" height="18" rx="4"/>
+      <rect x="1096" y="163" width="18" height="18" rx="4"/>
+      <rect x="1120" y="163" width="18" height="18" rx="4"/>
+      <rect x="1144" y="163" width="18" height="18" rx="4"/>
+      <!-- row 5 -->
+      <rect x="880" y="187" width="18" height="18" rx="4"/>
+      <rect x="904" y="187" width="18" height="18" rx="4"/>
+      <rect x="928" y="187" width="18" height="18" rx="4"/>
+      <rect x="976" y="187" width="18" height="18" rx="4"/>
+      <rect x="1000" y="187" width="18" height="18" rx="4"/>
+      <rect x="1048" y="187" width="18" height="18" rx="4"/>
+      <rect x="1072" y="187" width="18" height="18" rx="4"/>
+      <rect x="1096" y="187" width="18" height="18" rx="4"/>
+      <rect x="1120" y="187" width="18" height="18" rx="4"/>
+      <rect x="1144" y="187" width="18" height="18" rx="4"/>
+      <!-- row 6 -->
+      <rect x="880" y="211" width="18" height="18" rx="4"/>
+      <rect x="904" y="211" width="18" height="18" rx="4"/>
+      <rect x="952" y="211" width="18" height="18" rx="4"/>
+      <rect x="976" y="211" width="18" height="18" rx="4"/>
+      <rect x="1024" y="211" width="18" height="18" rx="4"/>
+      <rect x="1048" y="211" width="18" height="18" rx="4"/>
+      <rect x="1072" y="211" width="18" height="18" rx="4"/>
+      <rect x="1096" y="211" width="18" height="18" rx="4"/>
+      <rect x="1120" y="211" width="18" height="18" rx="4"/>
+      <rect x="1144" y="211" width="18" height="18" rx="4"/>
+    </g>
+    <!-- lit cells -->
+    <rect x="904" y="91" width="18" height="18" rx="4" fill="#78350F"/>
+    <rect x="976" y="91" width="18" height="18" rx="4" fill="#B45309"/>
+    <rect x="880" y="115" width="18" height="18" rx="4" fill="#B45309"/>
+    <rect x="928" y="115" width="18" height="18" rx="4" fill="#D97706"/>
+    <rect x="1024" y="115" width="18" height="18" rx="4" fill="#D97706"/>
+    <rect x="904" y="139" width="18" height="18" rx="4" fill="#F59E0B"/>
+    <rect x="952" y="139" width="18" height="18" rx="4" fill="#78350F"/>
+    <rect x="976" y="139" width="18" height="18" rx="4" fill="#B45309"/>
+    <rect x="1048" y="139" width="18" height="18" rx="4" fill="#F59E0B"/>
+    <rect x="928" y="163" width="18" height="18" rx="4" fill="#D97706"/>
+    <rect x="1000" y="163" width="18" height="18" rx="4" fill="#F59E0B"/>
+    <rect x="1072" y="163" width="18" height="18" rx="4" fill="#78350F"/>
+    <rect x="952" y="187" width="18" height="18" rx="4" fill="#78350F"/>
+    <rect x="1024" y="187" width="18" height="18" rx="4" fill="#D97706"/>
+    <rect x="928" y="211" width="18" height="18" rx="4" fill="#B45309"/>
+    <rect x="1000" y="211" width="18" height="18" rx="4" fill="#78350F"/>
+  </g>
+
+  <!-- caption -->
+  <text x="72" y="96" font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" font-size="14" letter-spacing="4" fill="#71717A">PUBLIC API · NO AUTH · NO TRACKING</text>
+
+  <!-- wordmark -->
+  <text x="72" y="176" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="84" fill="url(#gw-wordmark)">gitwrapped</text>
+
+  <!-- tagline -->
+  <text x="72" y="226" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#A1A1AA">your code has a story.</text>
+
+  <!-- sparkles -->
+  <path d="M 572 104 Q 576 116 588 120 Q 576 124 572 136 Q 568 124 556 120 Q 568 116 572 104 Z" fill="#FBBF24"/>
+  <path d="M 604 144 Q 605.5 148.5 610 150 Q 605.5 151.5 604 156 Q 602.5 151.5 598 150 Q 602.5 148.5 604 144 Z" fill="#FBBF24" opacity="0.65"/>
+
+  <!-- season mark -->
+  <text x="1232" y="286" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" font-size="14" letter-spacing="3" fill="#F59E0B">SEASON 2026</text>
+</svg>

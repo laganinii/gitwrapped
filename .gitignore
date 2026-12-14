@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# production builds
+build/
+dist/
+*.tsbuildinfo
+
+# local env files
+.env
+.env.*
+
+# vercel
+.vercel/
+
+# debug logs
+dev.log
+server.log
+npm-debug.log*
+bun-debug.log*
+
+# misc
+.DS_Store
+pnpm-lock.yaml
+package-lock.json
